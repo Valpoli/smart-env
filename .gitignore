@@ -1,0 +1,78 @@
+# =========================================
+# Maven build directories
+# =========================================
+target/
+**/target/
+**/logs/
+**/temp/
+**/tmp/
+
+# Keep the Maven wrapper scripts
+!mvnw
+!mvnw.cmd
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# Ignore other Maven wrapper artifacts
+.mvn/timing.properties
+
+# =========================================
+# Java build artifacts
+# =========================================
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================================
+# IDE and editor files
+# =========================================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.bak
+*~
+.project
+.classpath
+.settings/
+.nb-gradle/
+nbproject/private/
+
+# =========================================
+# Test and coverage reports
+# =========================================
+**/surefire-reports/
+**/failsafe-reports/
+**/test-output/
+**/jacoco.exec
+
+# =========================================
+# System files
+# =========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================================
+# Project-specific files
+# =========================================
+flows.json
+**/flow.json
+rapport final.pdf
+*.zip
+*.tar
+*.gz
+
+# =========================================
+# Files to keep in version control
+# =========================================
+!pom.xml
+!README.md
+!HELP.md
+!mvnw
+!mvnw.cmd
+!.mvn/wrapper/maven-wrapper.properties
+!.mvn/wrapper/maven-wrapper.jar
